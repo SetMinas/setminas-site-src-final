@@ -8,11 +8,7 @@ const nextConfig = {
             },
             {
                 protocol: "https",
-                hostname: "files.manuscdn.com",
-            },
-            {
-                protocol: "https",
-                hostname: "private-us-east-1.manuscdn.com",
+                hostname: "**.manuscdn.com",
             },
         ],
     },
